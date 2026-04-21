@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "tradingview-akshare-mcp": {
+      "command": "tradingview-akshare-mcp"
+    }
+  }
+}
